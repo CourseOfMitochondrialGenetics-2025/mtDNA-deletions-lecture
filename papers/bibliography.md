@@ -1,0 +1,39 @@
+# Библиография 
+
+Полный список научных источников, использованных при подготовке вебинара "Ваша ДНК-родословная: почему "поломки" в генах для одних имеют высокий риск, а для других - низкий?"
+
+1.	Poovathingal, S.K., Gruber, J., Lakshmanan, L., Halliwell, B., and Gunawan, R. (2012). Is mitochondrial DNA turnover slower than commonly assumed? Biogerontology 13, 557–564.
+2.	Rebolledo-Jaramillo, B., Su, M.S.-W., Stoler, N., McElhoe, J.A., Dickins, B., Blankenberg, D., Korneliussen, T.S., Chiaromonte, F., Nielsen, R., Holland, M.M., et al. (2014). Maternal age effect and severe germ-line bottleneck in the inheritance of human mitochondrial DNA. Proc Natl Acad Sci USA 111, 15474–15479.
+3.	Wilton, P.R., Zaidi, A., Makova, K., and Nielsen, R. (2018). A population phylogenetic view of mitochondrial heteroplasmy. Genetics 208, 1261–1274.
+4.	Kraytsberg, Y., Kudryavtseva, E., McKee, A.C., Geula, C., Kowall, N.W., and Khrapko, K. (2006). Mitochondrial DNA deletions are abundant and cause functional impairment in aged human substantia nigra neurons. Nat. Genet. 38, 518–520.
+5.	Bender, A., Krishnan, K.J., Morris, C.M., Taylor, G.A., Reeve, A.K., Perry, R.H., Jaros, E., Hersheson, J.S., Betts, J., Klopstock, T., et al. (2006). High levels of mitochondrial DNA deletions in substantia nigra neurons in aging and Parkinson disease. Nat. Genet. 38, 515–517.
+6.	Herbst, A., Pak, J.W., McKenzie, D., Bua, E., Bassiouni, M., and Aiken, J.M. (2007). Accumulation of mitochondrial DNA deletion mutations in aged muscle fibers: evidence for a causal role in muscle fiber loss. J. Gerontol. A Biol. Sci. Med. Sci. 62, 235–245.
+7.	Herbst, A., Wanagat, J., Cheema, N., Widjaja, K., McKenzie, D., and Aiken, J.M. (2016). Latent mitochondrial DNA deletion mutations drive muscle fiber loss at old age. Aging Cell 15, 1132–1139.
+8.	Yu-Wai-Man, P., Lai-Cheong, J., Borthwick, G.M., He, L., Taylor, G.A., Greaves, L.C., Taylor, R.W., Griffiths, P.G., and Turnbull, D.M. (2010). Somatic mitochondrial DNA deletions accumulate to high levels in aging human extraocular muscles. Invest. Ophthalmol. Vis. Sci. 51, 3347–3353.
+9.	Blakely, E.L., He, L., Taylor, R.W., Chinnery, P.F., Lightowlers, R.N., Schaefer, A.M., and Turnbull, D.M. (2004). Mitochondrial DNA deletion in “identical” twin brothers. J. Med. Genet. 41, e19.
+10.	Barritt, J.A., Brenner, C.A., Cohen, J., and Matt, D.W. (1999). Mitochondrial DNA rearrangements in human oocytes and embryos. Mol. Hum. Reprod. 5, 927–933.
+11.	Chan, C.C.W., Liu, V.W.S., Lau, E.Y.L., Yeung, W.S.B., Ng, E.H.Y., and Ho, P.C. (2005). Mitochondrial DNA content and 4977 bp deletion in unfertilized oocytes. Mol. Hum. Reprod. 11, 843–846.
+12.	Schon, E.A., Rizzuto, R., Moraes, C.T., Nakase, H., Zeviani, M., and DiMauro, S. (1989). A direct repeat is a hotspot for large-scale deletion of human mitochondrial DNA. Science 244, 346–349.
+13.	Goldstein, A., and Falk, M.J. (2019). Mitochondrial DNA deletion syndromes. In GeneReviews(®), R. A. Pagon, M. P. Adam, H. H. Ardinger, S. E. Wallace, A. Amemiya, L. J. Bean, T. D. Bird, N. Ledbetter, H. C. Mefford, R. J. Smith, et al., eds. (Seattle (WA): University of Washington, Seattle).
+14.	Vermulst, M., Wanagat, J., Kujoth, G.C., Bielas, J.H., Rabinovitch, P.S., Prolla, T.A., and Loeb, L.A. (2008). DNA deletions and clonal mutations drive premature aging in mitochondrial mutator mice. Nat. Genet. 40, 392–394.
+15.	Trifunovic, A., Wredenberg, A., Falkenberg, M., Spelbrink, J.N., Rovio, A.T., Bruder, C.E., Bohlooly-Y, M., Gidlöf, S., Oldfors, A., Wibom, R., et al. (2004). Premature ageing in mice expressing defective mitochondrial DNA polymerase. Nature 429, 417–423.
+16.	Khrapko, K., and Vijg, J. (2007). Mitochondrial DNA mutations and aging: a case closed? Nat. Genet. 39, 445–446.
+17.	Vermulst, M., Bielas, J.H., Kujoth, G.C., Ladiges, W.C., Rabinovitch, P.S., Prolla, T.A., and Loeb, L.A. (2007). Mitochondrial point mutations do not limit the natural lifespan of mice. Nat. Genet. 39, 540–543.
+18.	Hiona, A., Sanz, A., Kujoth, G.C., Pamplona, R., Seo, A.Y., Hofer, T., Someya, S., Miyakawa, T., Nakayama, C., Samhan-Arias, A.K., et al. (2010). Mitochondrial DNA mutations induce mitochondrial dysfunction, apoptosis and sarcopenia in skeletal muscle of mitochondrial DNA mutator mice. PLoS ONE 5, e11468.
+19.	Nicholas, A., Kraytsberg, Y., Guo, X., and Khrapko, K. (2009). On the timing and the extent of clonal expansion of mtDNA deletions: evidence from single-molecule PCR. Exp. Neurol. 218, 316–319.
+20.	Popadin, K., Safdar, A., Kraytsberg, Y., and Khrapko, K. (2014). When man got his mtDNA deletions? Aging Cell 13, 579–582.
+21.	Samuels, D.C., Schon, E.A., and Chinnery, P.F. (2004). Two direct repeats cause most human mtDNA deletions. Trends Genet. 20, 393–398.
+22.	Guo, X., Popadin, K.Y., Markuzon, N., Orlov, Y.L., Kraytsberg, Y., Krishnan, K.J., Zsurka, G., Turnbull, D.M., Kunz, W.S., and Khrapko, K. (2010). Repeats, longevity and the sources of mtDNA deletions: evidence from “deletional spectra”. Trends Genet. 26, 340–343.
+23.	Cortopassi, G.A. (2002). A neutral theory predicts multigenic aging and increased concentrations of deleterious mutations on the mitochondrial and Y chromosomes. Free Radic. Biol. Med. 33, 605–610.
+24.	Samuels, D.C. (2004). Mitochondrial DNA repeats constrain the life span of mammals. Trends Genet. 20, 226–229.
+25.	Khaidakov, M., Siegel, E.R., and Shmookler Reis, R.J. (2006). Direct repeats in mitochondrial DNA and mammalian lifespan. Mech. Ageing Dev. 127, 808–812.
+26.	Popadin, K., and Bazykin, G. (2008). Nucleotide repeats in mitochondrial genome determine human lifespan. Nature Precedings.
+27.	Bilal, E., Rabadan, R., Alexe, G., Fuku, N., Ueno, H., Nishigaki, Y., Fujita, Y., Ito, M., Arai, Y., Hirose, N., et al. (2008). Mitochondrial DNA haplogroup D4a is a marker for extreme longevity in Japan. PLoS ONE 3, e2421.
+28.	Alexe, G., Fuku, N., Bilal, E., Ueno, H., Nishigaki, Y., Fujita, Y., Ito, M., Arai, Y., Hirose, N., Bhanot, G., et al. (2007). Enrichment of longevity phenotype in mtDNA haplogroups D4b2b, D4a, and D5 in the Japanese population. Hum. Genet. 121, 347–356.
+29.	Khrapko, K. (2011). The timing of mitochondrial DNA mutations in aging. Nat. Genet. 43, 726–727.
+30.	Lujan, S.A., Longley, M.J., Humble, M.H., Lavender, C.A., Burkholder, A., Blakely, E.L., Alston, C.L., Gorman, G.S., Turnbull, D.M., McFarland, R., et al. (2020). Ultrasensitive deletion detection links mitochondrial DNA replication, disease, and aging. Genome Biol. 21, 248.
+31.	Payne, B.A.I., Wilson, I.J., Hateley, C.A., Horvath, R., Santibanez-Koref, M., Samuels, D.C., Price, D.A., and Chinnery, P.F. (2011). Mitochondrial aging is accelerated by anti-retroviral therapy through the clonal expansion of mtDNA mutations. Nat. Genet. 43, 806–810.
+32.	Phillips, A.F., Millet, A.R., Tigano, M., Dubois, S.M., Crimmins, H., Babin, L., Charpentier, M., Piganeau, M., Brunet, E., and Sfeir, A. (2017). Single-Molecule Analysis of mtDNA Replication Uncovers the Basis of the Common Deletion. Mol. Cell 65, 527-538.e6.
+33.	Albertini, A.M., Hofer, M., Calos, M.P., and Miller, J.H. (1982). On the formation of spontaneous deletions: the importance of short sequence homologies in the generation of large deletions. Cell 29, 319–328.
+34.	Persson, Ö., Muthukumar, Y., Basu, S., Jenninger, L., Uhler, J.P., Berglund, A.-K., McFarland, R., Taylor, R.W., Gustafsson, C.M., Larsson, E., et al. (2019). Copy-choice recombination during mitochondrial L-strand synthesis causes DNA deletions. Nat. Commun. 10, 759.
+35.	Canela, A., Maman, Y., Jung, S., Wong, N., Callen, E., Day, A., Kieffer-Kwon, K.-R., Pekowska, A., Zhang, H., Rao, S.S.P., et al. (2017). Genome organization drives chromosome fragility. Cell 170, 507-521.e18.
